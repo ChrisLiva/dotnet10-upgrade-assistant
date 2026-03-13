@@ -1,0 +1,9 @@
+{
+  "name": "dotnet10-upgrade-assistant",
+  "version": "1.0.0",
+  "description": "Helps upgrade .NET 8 codebases to .NET 10 by detecting breaking changes, checking dependency compatibility, and providing prioritized migration guidance.",
+  "author": {
+    "name": "Chris"
+  },
+  "keywords": ["dotnet", "upgrade", "migration", "breaking-changes", "dotnet10"]
+}
